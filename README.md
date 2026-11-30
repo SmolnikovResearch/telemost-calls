@@ -18,7 +18,7 @@
 
 Навык `telemost-calls` подключает бота к звонку и получает расшифровку через локальный `meeting_recorder` или настроенный сервис MeetScribe. В примере разбор выполняет ваш агент по уже готовому тексту, поэтому встреча, рекордер и доступ к календарю для него не нужны. Перед реальной записью согласуйте с организатором и участниками подключение бота, запись и дальнейшее использование расшифровки.
 
-Учебные заметки можно разобрать в бесплатном демо Capy AI в Telegram. На странице есть готовый запрос, а в протоколе Word - таблица и письмо клиенту с двумя вопросами для уточнения. [Открыть пример и демо](https://capyagent.ru/ru/ii-assistent-telegram/?utm_source=github&utm_medium=referral&utm_campaign=personal_manager#primer-vstrechi) · [Скачать протокол Word (.docx)](https://capyagent.ru/ru/ii-assistent-telegram/itogi-vstrechi.docx)
+Учебные заметки можно разобрать в личном рабочем чате ameli. [Откройте пример](https://ameliai.ru/ru/ii-assistent-telegram/?utm_source=github_telemost_calls&utm_medium=referral&utm_campaign=ameli_launch_3011#primer-vstrechi), нажмите «Попробовать бесплатно» и зарегистрируйтесь. Вставьте заметки и запрос выше в чат, затем сверьте ответ с исходным текстом. Для первой задачи доступны бесплатные кредиты, банковская карта не нужна.
 
 ## On-Demand Activation & Lazy Loading (`on-demand.json`)
 
